@@ -77,7 +77,7 @@ async function savePDF(){
     const counts=Object.keys(labels).map(k=>items.filter(x=>state.answers[x.ref]===k).length);
     const unanswered=items.filter(x=>!state.answers[x.ref]).length;
     
-const logo=await new Promise(r=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);r({d:c.toDataURL('image/png'),w:i.naturalWidth,h:i.naturalHeight})};i.onerror=()=>r(null);i.src='logo.png'});
+const logo=await new Promise(r=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);r({d:c.toDataURL('image/png'),w:i.naturalWidth,h:i.naturalHeight})};i.onerror=()=>r(null);i.src='UoBath_Logo_Information_Decisions_and_Operations_Division-White.png'});
 if(logo){const h=14,w=h*logo.w/logo.h;doc.addImage(logo.d,'PNG',M,y,w,h);y+=h+4}
     
     write('Prescribing competency profile',18,'bold',TEAL,0,2);
