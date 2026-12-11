@@ -8,13 +8,23 @@ details{border:1px solid #b9cdd4;border-radius:9px;margin:12px 0;padding:12px}su
 header h1{margin:0;font-size:1.6rem}
 .logo{max-height:60px;width:auto;max-width:100%}
 	footer{background:#000;color:#fff;padding:32px max(5%,calc((100% - 980px)/2));margin-top:32px}
-footer p{margin:0 0 20px;font-size:1.05rem}
-footer a{color:#fff;text-decoration:underline}
-footer a:hover{text-decoration-thickness:3px}
-footer a:focus-visible{outline:3px solid #ABDBFA;outline-offset:3px}
+	/* Footer Styles */ 
+:root{--pale-blue:#ABDBFA;--pale-blue-800:#285B7E}
+footer{background:#000;color:#fff;padding:32px max(5%,calc((100% - 980px)/2));margin-top:32px}
+footer a.ghost-button,footer a.ghost-button:visited{
+  font-family:"DM Sans",Arial,sans-serif;font-size:1.1875rem;font-weight:400;letter-spacing:.01em;line-height:1.5;
+  display:inline-block;min-width:160px;max-width:640px;padding:12px 16px;margin:0 0 24px;
+  background:none;border:4px solid var(--pale-blue);border-radius:2px;color:var(--pale-blue);
+  text-align:center;text-decoration:none}
+@media (min-width:64.0625em){footer a.ghost-button{font-size:1.3125rem}}
+footer a.ghost-button:hover,footer a.ghost-button:focus,footer a.ghost-button:active{
+  background-color:var(--pale-blue-800);color:var(--pale-blue)}
+footer a.ghost-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
 .badges{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
 .badges img{width:266px;max-width:100%;height:auto}
 .badges svg,.badges img{width:266px;max-width:10%;height:auto}	
+	
 </style>
 
 <header>
@@ -28,9 +38,10 @@ footer a:focus-visible{outline:3px solid #ABDBFA;outline-offset:3px}
   
 <main id="app"></main>
 	<footer class="no-print">
-  <p>Discover our range of <a href="https://www.bath.ac.uk/campaigns/clinical-pharmacy-practice-programmes-and-courses-for-pharmacists/" target="_blank" rel="noopener">Clinical pharmacy programmes and short courses for pharmacists</a> at the University of Bath</p>
-
-<div class="badges">
+		<footer class="no-print">
+  <img class="footer-logo" src="/UoBath_Logo_Information_Decisions_and_Operations_Division-White.png" alt="University of Bath">
+   <a class="ghost-button" href="https://www.bath.ac.uk/campaigns/clinical-pharmacy-practice-programmes-and-courses-for-pharmacists/" target="_blank" rel="noopener">Discover our range of Clinical pharmacy programmes and short courses for pharmacists at the University of Bath</a>
+  <div class="badges">
 <svg role="img" aria-label="UK Top 10 University, 2027" width="266" height="185" viewBox="0 0 266 185" 
 fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_27_10180)">
